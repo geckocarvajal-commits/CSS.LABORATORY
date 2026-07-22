@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>techshop</title>
+  <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
+  <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap)" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner container">
+      <a href="#" class="logo">jake <span>techshop</span></a>
+
+      <nav class="header__actions">
+        <button class="btn btn--ghost header__login" aria-label="Log in">Login</button>
+        <button class="btn btn--cart" aria-label="Cart">
+          <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+            <path d="M7 4h-2l-1 2h2l3.6 7.59-1.35 2.44A2 2 0 0 0 10 19h9v-2h-9l1.1-2h6.45a2 2 0 0 0 1.79-1.11l3.58-7.16A1 1 0 0 0 22 4h-3" fill="currentColor"/>
+          </svg>
+          <span class="badge" aria-label="items in cart">2</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__content">
+        <p class="eyebrow">Discover the newest gadgets with amazing discounts</p>
+        <h1 class="hero__title">shop now always avilable</h1>
+        <p class="hero__subtitle">Upgrade Your gadgets Today</p>
+        <div class="hero__cta">
+          <a href="#products" class="btn btn--primary">Shop bestsellers</a>
+          <a href="#filters" class="btn btn--ghost">Browse categories</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="filters container" id="filters" aria-label="Product filters">
+      <div class="pillbar" role="tablist" aria-label="Categories">
+        <button class="pill is-active" role="tab" aria-selected="true">All</button>
+        <button class="pill" role="tab" aria-selected="false">Laptops</button>
+        <button class="pill" role="tab" aria-selected="false">Headphones</button>
+        <button class="pill" role="tab" aria-selected="false">mouse</button>
+        <button class="pill" role="tab" aria-selected="false">keyboards</button>
+      </div>
+    </section>
+
+    <section class="products container" id="products" aria-label="Products">
+      <div class="grid">
+        <article class="card card--sale" data-rating="4.9">
+          <div class="card__media">
+            <img src="laptop.jpg" alt="Gaming Laptop" loading="lazy" />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Intel Core i7 • 16GB RAM</h3>
+            <p class="card__meta">30ml • Dermatologist tested</p>
+            <div class="card__rating" aria-label="Rating 4.9 out of 5">
+              <span class="stars">★★★★★</span>
+              <span class="rating__value">4.9</span>
+            </div>
+            <div class="card__price">
+              <span class="price--now">$54000.00</span>
+              <span class="price--old" aria-hidden="true">$61000.00</span>
+            </div>
+            <button class="btn btn--primary card__btn">Add to cart</button>
+          </div>
+        </article>
+
+        <article class="card card--low" data-rating="4.6">
+          <div class="card__media">
+            <img src="headphone.jpg" alt="Wireless Headphones" loading="lazy" />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Wireless Headphones</h3>
+            <p class="card__meta">Noise-cancelling • 30-hour battery life</p>
+            <div class="card__rating" aria-label="Rating 4.6 out of 5">
+              <span class="stars">★★★★☆</span>
+              <span class="rating__value">4.6</span>
+            </div>
+            <div class="card__price">
+              <span class="price--now">$1099.00</span>
+            </div>
+            <button class="btn btn--primary card__btn">Add to cart</button>
+          </div>
+        </article>
+
+        <article class="card" data-rating="4.8">
+          <div class="card__media">
+            <img src="mouse.jpg" alt="Gaming Mouse" loading="lazy" />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Gaming Mouse</h3>
+            <p class="card__meta">16000 DPI • Programmable buttons</p>
+            <div class="card__rating" aria-label="Rating 4.8 out of 5">
+              <span class="stars">★★★★★</span>
+              <span class="rating__value">4.8</span>
+            </div>
+            <div class="card__price">
+              <span class="price--now">$2999.99</span>
+            </div>
+            <button class="btn btn--primary btn--added card__btn" aria-pressed="true">Added ✓</button>
+          </div>
+        </article>
+
+        <article class="card" data-rating="4.3">
+          <div class="card__media">
+            <img src="keyboard.jpg" alt="Mechanical Keyboard" loading="lazy" />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Mechanical Keyboard</h3>
+            <p class="card__meta">RGB Backlight • Quiet Keys</p>
+            <div class="card__rating" aria-label="Rating 4.3 out of 5">
+              <span class="stars">★★★★☆</span>
+              <span class="rating__value">4.3</span>
+            </div>
+            <div class="card__price">
+              <span class="price--now">$1599.00</span>
+            </div>
+            <button class="btn btn--primary card__btn">Add to cart</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Gecko Carvajal techshop</p>
+      <nav class="footer__nav">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
